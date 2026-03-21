@@ -1,2 +1,5 @@
 # Claude Code
 .claude/
+
+*.md
+!README.md
