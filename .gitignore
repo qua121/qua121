@@ -1,5 +1,8 @@
-# Claude Code
-.claude/
+# Everything ignored by default
+*
 
-*.md
+# Only allow what's needed for GitHub profile
 !README.md
+!.gitignore
+!.github/
+!.github/**
