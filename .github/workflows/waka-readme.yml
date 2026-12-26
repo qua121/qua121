@@ -1,9 +1,10 @@
 name: Waka Readme
 
 on:
-  schedule:
-    # 毎日午前0時（UTC）に実行
-    - cron: '0 0 * * *'
+  # 毎日の自動実行は停止中。再開するには次の3つが必要:
+  # 1. Secrets に WAKATIME_API_KEY と GH_TOKEN を登録する
+  # 2. README.md に <!--START_SECTION:waka--> と <!--END_SECTION:waka--> を書く
+  # 3. ここに schedule を戻す（例: cron: '0 0 * * *'）
   workflow_dispatch:
 
 jobs:
