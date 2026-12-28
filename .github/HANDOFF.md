@@ -6,6 +6,7 @@ GitHub プロフィール(https://github.com/qua121)に出る README のリポ�
 
 ## 構成
 - `README.md`: 本文。画像は `.github/assets/` のファイルを使う。外部の画像サービスは、止まると画像が消えるため使わない。
+- `.github/assets/`: 見出しの絵(`banner-*`)とバッジ(`badge-*`)は `build.py` で作る。作品の画面(`shot-*`)は実際の画面を撮ったもの。翻訳の方のコメントは見本で、本物の視聴者のものではない。
 - `.github/workflows/waka-readme.yml`: WakaTime の統計を README に書き込む仕組み。自動実行は止めてあり、一度も成功していない。使うには、Secrets の `WAKATIME_API_KEY` と `GH_TOKEN`、README の書き込み場所の目印が必要。使わないなら消してよいかを、くあに聞く。
 - `.gitignore`: 必要なものだけを公開するため、すべて除外してから許可する形。新しいファイルを置くときは、ここに許可を足す。この文書は、許可済みの `.github/` に置いてある。
 
